@@ -1,16 +1,27 @@
-## Hi there 👋
+<h1 align="center">Hi, I'm BlueNecko 👋</h1>
 
-<!--
-**BlueNecko/bluenecko** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  Building things one step at a time.<br/>
+  Always learning, always improving.
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  <a href="https://github.com/BlueNecko">
+    <img src="https://img.shields.io/badge/GitHub-BlueNecko-181717?style=for-the-badge&logo=github" alt="GitHub badge" />
+  </a>
+  <a href="https://codolio.com/profile/bluenecko">
+    <img src="https://img.shields.io/badge/Codolio-Profile-5A45FF?style=for-the-badge" alt="Codolio badge" />
+  </a>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🌱 Right now
+- Exploring ideas and building practical projects.
+- Keeping code clean, simple, and maintainable.
+- Open to learning from feedback and collaboration.
+
+### 📊 Snapshot
+<p align="center">
+  <img src="https://codolio.com/profile/bluenecko/card" alt="BlueNecko Codolio card" />
+</p>
